@@ -2,7 +2,7 @@
 
 Code release for **BGO: Backward Gradient Organization for Transferable Vision-Language Attacks in Multimodal Search**.
 
-This README accompanies the current manuscript prepared for submission to *Multimedia Systems*. The manuscript has not been accepted or published.
+This README accompanies the current manuscript submitted to *Multimedia Systems*. The manuscript has not been accepted or published.
 
 ## Brief Introduction
 
